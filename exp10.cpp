@@ -1,4 +1,3 @@
-// LR(0) Items - Compact Version
 #include <iostream>
 #include <vector>
 #include <tuple>
